@@ -6,7 +6,7 @@ row itself. Unique, never changed, deleted and restored with its row. For
 addresses people scan or type: `https://example.com/c/BK7Q2MX4`.
 
 ```clojure
-io.github.p4ulcristian/groundwork-short-codes {:git/tag "v0.1.2" :git/sha "41ecd9f"}
+io.github.p4ulcristian/groundwork-short-codes {:git/tag "v0.1.3" :git/sha "9b8e4d2"}
 ```
 
 ## What an app declares
