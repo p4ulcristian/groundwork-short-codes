@@ -5,7 +5,7 @@
 
  :deps
  {;; the server's half: a savepoint around inserts that may meet a code clash
-  io.github.p4ulcristian/groundwork-postgres {:git/tag "v0.5.8" :git/sha "f867b9f"}}
+  io.github.p4ulcristian/groundwork-postgres {:git/tag "v0.6.1" :git/sha "3863dd847be976e980f09e8668db067718fa6ff9"}}
 
  :aliases
  {;; the tests:  clojure -X:test  (the Postgres ones need POSTGRES_TEST_PORT, see README.md)
